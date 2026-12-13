@@ -17,6 +17,23 @@
         align-items: center;
         gap: 120px;
       }
+      .contact {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .stats {
+        display: flex;
+        justify-content: space-between;
+      }
+      .footer {
+        background-color: darkgreen;
+        display: flex;
+        justify-content: space-between;
+      }
+      .medical {
+        color: green;
+      }
     </style>
   </head>
   <body>
@@ -40,7 +57,10 @@
     <div class="hero">
       <div class="hero__left">
         <h3>Xush kelibsiz, DOCTORCARE 👋</h3>
-        <h1>Hamma uchun soddalashtirilgan tibbiy xizmat</h1>
+        <h1>
+          Hamma uchun soddalashtirilgan
+          <span class="medical">tibbiy xizmat</span>
+        </h1>
         <p>
           DoctorCare shifokorlari kasallikning asosiy sababini davolash va uzoq
           muddatli davolanishni ta'minlash uchun simptomlardan tashqariga
@@ -54,6 +74,20 @@
     </div>
 
     <!-- Stats section -->
+    <div class="stats">
+      <div class="stats__item">
+        <h3>+3.500</h3>
+        <p>Bemorlar davolanadi</p>
+      </div>
+      <div class="stats__item">
+        <h3>+15</h3>
+        <p>Mutaxassislar mavjud</p>
+      </div>
+      <div class="stats__item">
+        <h3>+15</h3>
+        <p>Tibbiy xizmatlar</p>
+      </div>
+    </div>
 
     <!-- About section -->
     <div class="about">
@@ -76,5 +110,31 @@
     </div>
 
     <!-- Contact section -->
+    <div class="contact">
+      <div class="contact__left">
+        <h2>Biz bilan bog'lanish!</h2>
+        <p>R. Amauri Souza, 346</p>
+        <p>contato@doctorcare.com</p>
+        <button>Maslahatlashish</button>
+      </div>
+
+      <div class="contact__right">
+        <img src="./images/contact-image.png" alt="contact-image" />
+      </div>
+    </div>
+
+    <!-- Footer(eng pastki) section -->
+    <div class="footer">
+      <div class="footer__left">
+        <img src="./images/logo-white.svg" alt="Logo" />
+        <p>©2026 - DoctorCare.</p>
+        <p>Barcha huquqlar himoyalangan.</p>
+      </div>
+      <div class="footer__right">
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        <a href="https://facebook.com/" target="_blank">Facebook</a>
+        <a href="https://youtube.com/" target="_blank">Youtube</a>
+      </div>
+    </div>
   </body>
 </html>
