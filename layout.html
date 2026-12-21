@@ -1,0 +1,154 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Layout va semantics bo'yicha amaliyot</title>
+    <style>
+      .header {
+        display: flex;
+        justify-content: space-between;
+      }
+      .hero {
+        display: flex;
+        align-items: center;
+        gap: 120px;
+      }
+      .about {
+        display: flex;
+        align-items: center;
+        gap: 120px;
+      }
+      .contact {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .stats {
+        display: flex;
+        justify-content: space-between;
+      }
+      .footer {
+        background-color: darkgreen;
+        display: flex;
+        justify-content: space-between;
+      }
+      .medical {
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header section(websitening bosh qismi) -->
+    <header>
+      <div class="header">
+        <div>
+          <img src="./images/logo.svg" alt="Logo" />
+        </div>
+        <nav>
+          <a href="#">Boshlash</a>
+          <a href="#">Biz haqimizda</a>
+          <a href="#">Xizmatlar</a>
+          <a href="#">Bog'lanish</a>
+        </nav>
+        <div>
+          <button>Rejalashtirish</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section>
+        <div class="hero">
+          <div class="hero__left">
+            <h3>Xush kelibsiz, DOCTORCARE 👋</h3>
+            <h1>
+              Hamma uchun soddalashtirilgan
+              <span class="medical">tibbiy xizmat</span>
+            </h1>
+            <p>
+              DoctorCare shifokorlari kasallikning asosiy sababini davolash va
+              uzoq muddatli davolanishni ta'minlash uchun simptomlardan
+              tashqariga chiqadilar.
+            </p>
+            <button>Maslahatlashish</button>
+          </div>
+          <div class="hero__right">
+            <img src="./images/hero-image.png" alt="hero image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats section -->
+      <section>
+        <div class="stats">
+          <div class="stats__item">
+            <h3>+3.500</h3>
+            <p>Bemorlar davolanadi</p>
+          </div>
+          <div class="stats__item">
+            <h3>+15</h3>
+            <p>Mutaxassislar mavjud</p>
+          </div>
+          <div class="stats__item">
+            <h3>+15</h3>
+            <p>Tibbiy xizmatlar</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section>
+        <div class="about">
+          <div class="about__left">
+            <img src="./images/about-image.png" alt="About image" />
+          </div>
+          <div class="about__right">
+            <h3>Biz haqimizda</h3>
+            <h2>Biz kimligimizni va nima uchun mavjudligimizni tushuning</h2>
+            <p>
+              Ular juda yumshoq va og'riqli joyni tark etmaydilar. U o'z
+              oilasiga xizmat ko'rsatishni xohlaydi. Ular juda yumshoq va
+              og'riqli joyni tark etmaydilar. U o'z oilasiga xizmat ko'rsatishni
+              xohlaydi. Ular juda yumshoq va og'riqli joyni tark etmaydilar. U
+              o'z oilasiga xizmat ko'rsatishni xohlaydi. Ular juda yumshoq va
+              og'riqli joyni tark etmaydilar. U o'z oilasiga xizmat ko'rsatishni
+              xohlaydi. Ular juda yumshoq va og'riqli joyni tark etmaydilar.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section>
+        <div class="contact">
+          <div class="contact__left">
+            <h2>Biz bilan bog'lanish!</h2>
+            <p>R. Amauri Souza, 346</p>
+            <p>contato@doctorcare.com</p>
+            <button>Maslahatlashish</button>
+          </div>
+
+          <div class="contact__right">
+            <img src="./images/contact-image.png" alt="contact-image" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer(eng pastki) section -->
+    <footer>
+      <div class="footer">
+        <div class="footer__left">
+          <img src="./images/logo-white.svg" alt="Logo" />
+          <p>©2026 - DoctorCare.</p>
+          <p>Barcha huquqlar himoyalangan.</p>
+        </div>
+        <div class="footer__right">
+          <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+          <a href="https://facebook.com/" target="_blank">Facebook</a>
+          <a href="https://youtube.com/" target="_blank">Youtube</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
